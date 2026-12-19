@@ -1,0 +1,54 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/free-graph",
+  "purpose": "Provenance-first graph packet tools; no promotion or global truth authority.",
+  "useme": "README.md",
+  "capabilities": [
+    {
+      "id": "graph.validate",
+      "summary": "Validate a provenance packet and emit its ID and counts",
+      "inputs": [
+        "graph-packet"
+      ],
+      "outputs": [
+        "validation-report"
+      ],
+      "effects": [
+        "read-packet"
+      ],
+      "source": "scripts/fg.py",
+      "state": "implemented"
+    },
+    {
+      "id": "graph.neighbors",
+      "summary": "Inspect bounded neighbors of a node",
+      "inputs": [
+        "graph-packet",
+        "node-id",
+        "depth"
+      ],
+      "outputs": [
+        "neighbor-report"
+      ],
+      "effects": [
+        "read-packet"
+      ],
+      "source": "scripts/fg.py",
+      "state": "implemented"
+    }
+  ],
+  "neighbors": [
+    {
+      "repository": "the-static-collective/CANNON",
+      "relation": "prospective source atlas consumer"
+    },
+    {
+      "repository": "the-static-collective/fogGlass",
+      "relation": "prospective uncertainty visualization"
+    },
+    {
+      "repository": "the-static-collective/metaCARP",
+      "relation": "prospective composition"
+    }
+  ]
+}
